@@ -1,0 +1,33 @@
+body{
+    background-color: bisque;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90dvh;
+    flex-direction: column;
+        padding: 10px;
+}
+.choices{
+    font-size:40px;
+    border-radius: 50%;
+    height: 100px;
+    width:100px;
+    margin: 5px
+
+}
+.choices:hover{
+    border: 5px solid red;
+    padding: 20px
+
+}
+
+.hidden{
+    visibility: hidden;
+}
+#Reset{
+    margin:10px;
+    padding:5px;
+}
+#results{
+    min-height:20px
+}
